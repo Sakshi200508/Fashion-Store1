@@ -1,0 +1,76 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f5f7fb;
+}
+
+/* Navbar */
+.custom-navbar {
+  background: linear-gradient(90deg, #141e30, #243b55);
+  padding: 15px;
+}
+
+.logo {
+  color: white;
+  font-weight: 600;
+}
+
+/* Cart Button */
+.cart-btn {
+  background: #ff6b6b;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 20px;
+  color: white;
+  font-weight: 500;
+}
+
+/* Hero Section */
+.hero {
+  height: 60vh;
+  background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+              url('https://images.unsplash.com/photo-1521335629791-ce4aec67dd53');
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+}
+
+.shop-btn {
+  background: #ff6b6b;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  color: white;
+  margin-top: 10px;
+}
+
+/* Product Card */
+.card {
+  border: none;
+  border-radius: 15px;
+  background: rgba(255,255,255,0.8);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.card img {
+  border-radius: 10px;
+}
+
+/* Button */
+.btn-primary {
+  background: #6c5ce7;
+  border: none;
+  border-radius: 20px;
+}
+
+.btn-primary:hover {
+  background: #4834d4;
+}
